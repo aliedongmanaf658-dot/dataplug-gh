@@ -508,6 +508,21 @@ function deleteBundle(srv, net, idx){ if(!confirm('Delete this item?')) return; 
 function showSettings(){ const el=document.getElementById('settingsPanel'); el.style.display=el.style.display==='none'?'block':'none'; document.getElementById('priceEditor').style.display='none'; document.getElementById('setPaystack').value = config.paystackKey==="YOUR_PAYSTACK_PUBLIC_KEY"?'':config.paystackKey; document.getElementById('setSmsKey').value = config.smsApiKey==="YOUR_ARKESEL_API_KEY"?'':config.smsApiKey; document.getElementById('setMomo').value = config.momoNumber; document.getElementById('setWhatsapp').value = config.whatsapp; }
 function saveSettings(){ config.paystackKey=document.getElementById('setPaystack').value || "YOUR_PAYSTACK_PUBLIC_KEY"; config.smsApiKey=document.getElementById('setSmsKey').value || "YOUR_ARKESEL_API_KEY"; config.momoNumber=document.getElementById('setMomo').value || "0532946673"; config.whatsapp=document.getElementById('setWhatsapp').value || "233532946673"; saveConfig(); alert('Settings saved! Paystack #1 is now active.'); }
 (function(){ let h=JSON.parse(localStorage.getItem('aliedong26_myhub')||'null'); if(h){ document.getElementById('myHubBox').style.display='block'; document.getElementById('myHubName').innerText=h.name+' ('+h.phone+')'; document.getElementById('myHubLink').innerText=h.link; document.getElementById('myHubProfit').innerText=h.markup; document.getElementById('hubName').value=h.name; document.getElementById('hubPhone').value=h.phone; document.getElementById('hubMarkup').value=h.markup; } })();
+  Here is the code — copy this whole thing:
+<!-- ALIEDONG26 - PASTE BEFORE </html> -->
+<div style="background:#25D366;padding:25px;text-align:center;border-radius:16px;margin:20px 5%;">
+<h3 style="color:#fff;">📢 Follow Aliedong 26 Data Deals</h3>
+<p style="color:#fff;font-size:14px;margin:8px 0;">Get daily cheap data deals, promo &amp; giveaways first!</p>
+<a href="https://whatsapp.com/channel/0029VbF4ixK8PgsMemkMLm1y" target="_blank" style="display:inline-block;background:#fff;color:#25D366;padding:13px 25px;border-radius:30px;font-weight:800;text-decoration:none;margin-top:10px;">Follow Channel ➜</a>
+</div>
+<script>
+function placeOrder(){
+var num = document.getElementById('buyerNumber').value;
+if(!num){ alert('Enter recipient number'); return; }
+var msg = "NEW ORDER - Aliedong826 Network: " + currentBundle.net + " Bundle: " + currentBundle.size + " Price: GHs " + currentBundle.price + " Recipient: " + num;
+window.open("https://wa.me/233532946673?text=" + encodeURIComponent(msg), "_blank");
+alert('Order sent to Owner on WhatsApp! We will deliver in 5 mins.');
+}
 </script>
 </body>
 </html>
